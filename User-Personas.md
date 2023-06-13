@@ -6,4 +6,5 @@ Framing User Personas in terms of needs is especially appropriate for Personas t
 
 ## Keyboard User
 
-Kian is comfortable with technology always curious
+Kian is comfortable with technology, always curious about the latest technology. 
+
