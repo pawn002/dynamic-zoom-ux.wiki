@@ -10,26 +10,26 @@ Kian is comfortable with technology, always curious about the latest technology 
 
 Because of a sporting accident, Kian uses a modified pointing device preferring to use his keyboard for most computer interactions.
 
-Kian’s curiosity for the latest technology typically has him stick with experiences longer than some users with disabilities but when he reaches parts of an experience where using a pointing device become tedious and it’s obvious he can’t use the keyboard to reach content, he gives up. 
+Kian’s curiosity for the latest technology typically has him stick with experiences longer than some users with disabilities but when he reaches parts of an experience where using a pointing device become tedious, and it’s obvious he can’t use the keyboard to reach content, he gives up. 
 
 ## Zelda
 
 Zelda is a creature of comfort who wants her experiences to be as easy as possible; even on days where things don't line up like when she forgets her glasses.
 
-Although she only has a minor strength prescription for far sightedness, she typically sets her operating system preferences so that everything is typically 150% of their typical size. Additionally, she usually zooms in and out of her browser windows to make what she sees in the browser bigger or smaller as she needs.
+Although she only has a minor strength prescription for far sightedness, she typically sets her operating system preferences so that everything is typically 150% of their typical size. Additionally, she usually zooms in and out of her browser windows to make what she sees in the browser bigger or smaller to fit her preferences.
 
-Zelda thinks she has reasonable expectations for experiences. If she does something to make something bigger, she expects what she is interested in to get bigger and remain comfortable to use. Time and time again, she experiences web content where her attempts to zoom result in either things refusing to become bigger or things getting bigger but also becoming harder to use.
+Zelda thinks she has reasonable expectations for experiences. If she does something to make something bigger, she expects what she is interested in to get bigger and remain comfortable to use. Time and time again, she experiences web content where her attempts to zoom result in either things refusing to become bigger or things getting bigger but also harder to use with blocked content and unecessary scrollbars.
 
 ## Sammy
 
 Sammy is a vocal person who says something when they see something. They naturally challenge what is established, having the grit to make the change they want to see.
 
-Sammy is a new user of screen readers having recently losing his vision in a cooking accident.
+Sammy is a new user of screen readers having recently lost his vision in a cooking accident.
 
 Rising to this new challenge, he is diving into learning what is necessary to thrive in his new context.
 
 Despite their intensity, it has been painful to realize how benign his colleagues are in excluding him; this especially hurts because he was once like them; without disability and just as insensitive to people with disabilities.
 
-He is now in a place where is passively excluded from many experiences having to tread more carefully than they have been used to just to have equitable access.
+He is now in a place where he is passively excluded from many experiences while also having to tread more carefully, than he is used to, to achieve the smallest bit of equitable access.
 
-Because of his daily struggles, he especially appreciative when experiences have been obviously tested for screen reader usability because it is one less battle he has to fight.
+Because of his daily struggles, he is especially appreciative when experiences have been obviously tested for screen reader usability because it is one less battle he has to fight.
