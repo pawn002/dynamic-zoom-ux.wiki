@@ -8,6 +8,8 @@ Framing User Personas in terms of needs is especially appropriate for Personas t
 
 Kian is comfortable with technology, always curious about the latest technology despite being usually excluded from it; at least initially.
 
+>"Things are going so fast it's hard to keep up. Tech is updating all the time, and I would love it if staying up to date was easier."
+
 Because of a sporting accident, Kian uses a modified pointing device preferring to use his keyboard for most computer interactions.
 
 Kian’s curiosity for the latest technology typically has him stick with experiences longer than some users with disabilities but when he reaches parts of an experience where using a pointing device become tedious, and it’s obvious he can’t use the keyboard to reach content, he gives up. 
@@ -16,6 +18,8 @@ Kian’s curiosity for the latest technology typically has him stick with experi
 
 Zelda is a creature of comfort who wants her experiences to be as easy as possible; even on days where things don't line up like when she forgets her glasses.
 
+>"Life's hard enough already ya'll. I'm going to make things as easy for myself as possible."
+
 Although she only has a minor strength prescription for far sightedness, she typically sets her operating system preferences so that everything is typically 150% of their typical size. Additionally, she usually zooms in and out of her browser windows to make what she sees in the browser bigger or smaller to fit her preferences.
 
 Zelda thinks she has reasonable expectations for experiences. If she does something to make something bigger, she expects what she is interested in to get bigger and remain comfortable to use. Time and time again, she experiences web content where her attempts to zoom result in either things refusing to become bigger or things getting bigger but also harder to use with blocked content and unecessary scrollbars.
@@ -23,6 +27,8 @@ Zelda thinks she has reasonable expectations for experiences. If she does someth
 ## Sammy
 
 Sammy is a vocal person who says something when they see something. They naturally challenge what is established, having the grit to make the change they want to see.
+
+>"I know what I'm entitled to so it's especially clear when folks are phoning it in."
 
 Sammy is a new user of screen readers having recently lost his vision in a cooking accident.
 
